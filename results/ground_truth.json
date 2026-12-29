@@ -1,0 +1,20 @@
+{
+  "true_risk_difference": -0.019559072922555116,
+  "true_risk_sglt2": 0.07100056529112493,
+  "true_risk_sulfonylurea": 0.09055963821368004,
+  "n_eligible_in_generator": 8845,
+  "generator_crude_risk_difference": 0.02027523765131002,
+  "generator_confounding_bias": 0.039834310573865134,
+  "n_persons": 20000,
+  "seed": 20241229,
+  "equipoise": {
+    "proportion_in_equipoise": 0.8308648954211418,
+    "proportion_extreme": 0.009157716223855285,
+    "mean_preference_treated": 0.5432052951413094,
+    "mean_preference_comparator": 0.45677090683127075
+  },
+  "max_abs_smd_before": 0.3958268552098749,
+  "max_abs_smd_after": 0.015570804503852736,
+  "analysis_n": 8845,
+  "analysis_outcomes": 717
+}

@@ -1,0 +1,6 @@
+check,value,threshold,pass
+Cohorts are mutually exclusive,0.0,0 shared subjects,True
+Minimum outcome count,717.0,>= 100,True
+Covariate balance after adjustment (max |SMD|),0.0156,< 0.1,True
+Clinical equipoise (preference score 0.3-0.7),0.8309,>= 0.5,True
+Imbalance existed before adjustment (max |SMD|),0.3958,> 0.1 (else adjustment is untested),True

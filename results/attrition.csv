@@ -1,0 +1,13 @@
+cohort,step,rule,remaining,dropped,pct_remaining
+SGLT2 inhibitor new users,0,Entry events (primary criteria),6008,0,100.0
+SGLT2 inhibitor new users,1,Age 18 or older at index,6008,0,100.0
+SGLT2 inhibitor new users,2,Type 2 diabetes any time prior to index,5252,756,87.42
+SGLT2 inhibitor new users,3,Metformin exposure in the 365 days before index,4271,981,71.09
+SGLT2 inhibitor new users,4,No sulfonylurea exposure before index (new-user design),4271,0,71.09
+Sulfonylurea new users,0,Entry events (primary criteria),6385,0,100.0
+Sulfonylurea new users,1,Age 18 or older at index,6385,0,100.0
+Sulfonylurea new users,2,Type 2 diabetes any time prior to index,5626,759,88.11
+Sulfonylurea new users,3,Metformin exposure in the 365 days before index,4574,1052,71.64
+Sulfonylurea new users,4,No SGLT2 inhibitor exposure before index (new-user design),4574,0,71.64
+Heart failure hospitalisation,0,Entry events (primary criteria),2815,0,100.0
+Heart failure hospitalisation,1,"Occurs during an inpatient visit (hospitalisation, not an outpatient mention)",981,1834,34.85
